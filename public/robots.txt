@@ -1,0 +1,9 @@
+# *
+User-agent: *
+Allow: /
+
+# Host
+Host: https://removecomments.vercel.app
+
+# Sitemaps
+Sitemap: https://removecomments.vercel.app/sitemap.xml

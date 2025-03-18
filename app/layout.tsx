@@ -19,7 +19,8 @@ export default function RootLayout({
         <meta name="viewport" content="width=device-width, initial-scale=1" />
         <link rel="stylesheet" href="./globals.css" />
         <link rel="icon" href="https://img.icons8.com/ios-filled/50/laptop-coding.png" type="image/x-icon" />
-      </head>
+        <meta name="description" content="Easily remove comments from JavaScript, Python, C++, and other programming languages. Try now!" />
+</head>
       <body>
        
         <main>{children}</main>
