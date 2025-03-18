@@ -14,18 +14,20 @@ export default function RootLayout({
 }>) {
   return (
     <html lang="en">
-<head>
-        <meta charSet="UTF-8" />
-        <meta name="viewport" content="width=device-width, initial-scale=1" />
-        <link rel="stylesheet" href="./globals.css" />
-        <link rel="icon" href="https://img.icons8.com/ios-filled/50/laptop-coding.png" type="image/x-icon" />
-        <meta name="description" content="Easily remove comments from JavaScript, Python, C++, and other programming languages. Try now!" />
-</head>
-      <body>
-       
-        <main>{children}</main>
+    <head>
+        <meta charSet="UTF-8"/>
+        <meta name="viewport" content="width=device-width, initial-scale=1"/>
+        <link rel="stylesheet" href="./globals.css"/>
+        <link rel="icon" href="https://img.icons8.com/ios-filled/50/laptop-coding.png" type="image/x-icon"/>
+        <meta name="description"
+              content="Easily remove comments from JavaScript, Python, C++, and other programming languages. Try now!"/>
+        <meta name="google-adsense-account" content="ca-pub-8813104713152167"/>
+    </head>
+    <body>
 
-      </body>
+    <main>{children}</main>
+
+    </body>
     </html>
   );
 }
