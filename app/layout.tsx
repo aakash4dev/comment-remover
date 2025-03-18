@@ -1,20 +1,30 @@
-import type { Metadata } from 'next'
-import './globals.css'
+import type { Metadata } from 'next';
+import './globals.css';
 
 export const metadata: Metadata = {
-  title: 'v0 App',
-  description: 'Created with v0',
+  title: 'Comment Remover',
+  description: 'Easily remove comments from code and text.',
   generator: 'v0.dev',
-}
+};
 
 export default function RootLayout({
   children,
 }: Readonly<{
-  children: React.ReactNode
+  children: React.ReactNode;
 }>) {
   return (
     <html lang="en">
-      <body>{children}</body>
+<head>
+        <meta charSet="UTF-8" />
+        <meta name="viewport" content="width=device-width, initial-scale=1" />
+        <link rel="stylesheet" href="./globals.css" />
+        <link rel="icon" href="https://img.icons8.com/ios-filled/50/laptop-coding.png" type="image/x-icon" />
+      </head>
+      <body>
+       
+        <main>{children}</main>
+
+      </body>
     </html>
-  )
+  );
 }

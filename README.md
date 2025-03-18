@@ -1,6 +1,8 @@
 # Next.js Comment Remover
 
+### Hosted at Domain: https://removecomments.vercel.app/
 ![Next.js Comment Remover](public/preview.png)
+
 
 A simple web application built with **Next.js** that allows users to remove comments from text or code snippets easily.
 
@@ -45,13 +47,12 @@ nextjs-comment-remover/
 ```
 
 ## 🤝 Contributing
-Feel free to fork the repository, make improvements, and submit pull requests. Contributions are always welcome!
-
+Feel free to clone & fork the repository, make improvements, and submit pull requests. Contributions are always welcome!
 ## 📜 License
 This project is open-source and available under the [MIT License](LICENSE).
+Use for yourself as you please, but please do not claim it as your own work. If you use it, a link back to this repository would be appreciated.
 
 ---
-
-Made with ❤️ using **Next.js**
+Made with ❤️ using **Next.js & V0**
 
 
