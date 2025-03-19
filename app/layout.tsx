@@ -22,6 +22,9 @@ export default function RootLayout({
         <meta name="description"
               content="Easily remove comments from JavaScript, Python, C++, and other programming languages. Try now!"/>
         <meta name="google-adsense-account" content="ca-pub-8813104713152167"/>
+        <script async
+                src="https://pagead2.googlesyndication.com/pagead/js/adsbygoogle.js?client=ca-pub-8813104713152167"
+                crossOrigin="anonymous"></script>
     </head>
     <body>
 
